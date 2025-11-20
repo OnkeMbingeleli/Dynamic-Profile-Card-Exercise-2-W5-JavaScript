@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Profile Card — Rainbow Magic</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="Dynamic_Profile_Card.css" />
+</head>
+<body>
+
+  <canvas id="particles" class="particles" aria-hidden="true"></canvas>
+
+  <main class="app">
+    <button id="themeToggle" class="tiny">Toggle Dark/Light</button>
+
+    <section id="profileCard" class="card" tabindex="0" aria-label="Profile Card">
+      <div class="card-border"></div>
+
+      <div class="card-inner">
+        <div class="avatar-wrap" aria-hidden="false">
+          <img id="profileImage" class="avatar" src="https://www.instagram.com/masiza_1808_onke/p/Cqk6iZfod5G/" alt="Profile image">
+          <div class="avatar-glow" aria-hidden="true"></div>
+        </div>
+
+        <h2 id="profileName" class="name">Onke Masiza Mbingeleli</h2>
+        <p id="profileRole" class="role" aria-live="polite"></p>
+        <p id="profileBio" class="bio">Passionate about coding and learning new technologies.</p>
+
+        <div class="controls">
+          <button id="updateNameBtn" class="btn">Update Name</button>
+          <button id="updateRoleBtn" class="btn">Update Role</button>
+          <button id="changeImageBtn" class="btn">Change Image</button>
+          <button id="toggleStatusBtn" class="btn accent">Toggle Active Status</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="hint">Hover & tilt the card • Click buttons to edit • Rainbow magic enabled ✨</footer>
+  </main>
+
+  <script src="Dynamic_Profile_Card.js" defer></script>
+</body>
+</html>
